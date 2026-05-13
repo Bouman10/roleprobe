@@ -22,6 +22,8 @@ The app then uses an external AI API to generate 3 role-specific interview quest
 - TypeScript
 - Tailwind CSS
 - Groq API (OpenAI-compatible)
+
+Live link: https://roleprobe.vercel.app/
 ---
 ## How It Works
 1. User enters a job title
